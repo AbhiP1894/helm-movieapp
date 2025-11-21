@@ -1,0 +1,9 @@
+---
+# Source: movie-app/templates/backend-configmap.yaml
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: movie-backend-config
+  namespace: movie-app
+data:
+  PORT: "5000"

@@ -1,0 +1,10 @@
+namespace: movie-app
+backend:
+  image: rakhidhomane/movieapp-backend:2
+  port: 5000
+  mongoUri: ""
+frontend:
+  image: rakhidhomane/movieapp-ui:2
+  service:
+    nodePort: 30000
+
